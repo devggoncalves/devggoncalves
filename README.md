@@ -19,7 +19,7 @@ Estudo, construo ferramentas e deixo o Windows no ponto para jogar.
 | | |
 | --- | --- |
 | **ID** | `devggoncalves` |
-| **Classe** | Dev Pleno |
+| **Classe** | Dev Sênior |
 | **Região** | Santo André, SP |
 | **Tipo** | Aço · Elétrico |
 | **Golpe** | Otimizar o PC e continuar estudando |
